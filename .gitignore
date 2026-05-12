@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyc
+*.egg-info/
+dist/
+build/
+*.spec
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Config
+.pomodoro_config.json
+.pomodoro_log.json
